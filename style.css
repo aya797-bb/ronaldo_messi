@@ -1,0 +1,14 @@
+
+body {
+    background:linear-gradient(45deg, #4ade80, #22d3ee
+);
+    color:brown;
+    text-align: center;
+    line-height: 1.5;
+}
+img {
+    color: red;
+    background-color: blue;
+    width: 200px;
+    height: auto;
+}
